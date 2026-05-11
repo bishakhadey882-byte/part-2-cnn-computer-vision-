@@ -122,7 +122,7 @@ part-2-cnn-computer-vision/
 
 ## Requirements
 ```
-tensorflow>=2.10.0
+tensorflow>=2.21.0
 numpy
 pandas
 matplotlib
