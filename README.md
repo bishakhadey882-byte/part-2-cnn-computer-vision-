@@ -9,7 +9,7 @@
 Build a CNN model to classify manufacturing product surface images into 4 defect categories: `normal`, `scratch`, `dent`, and `stain`.
 
 ## Dataset
-- **Source:** Synthetic Manufacturing Defect Image Dataset (provided via Google Drive)
+- **Source:** Synthetic Manufacturing Defect Image Dataset ( https://drive.google.com/drive/folders/1akV6po4Nrgkc3yQrJkzA6cJIV-wBvUYs?usp=sharing )
 - **Total Images:** 480 (120 per class — perfectly balanced)
 - **Image Size:** 96×96 pixels (resized to 64×64 for training)
 - **Classes:** normal | scratch | dent | stain
